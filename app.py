@@ -4,7 +4,7 @@ import plotly.express as px
 from datetime import datetime
 
 
-st.title("Singapore HDB Resale Dashboard")
+st.title("Singapore HDB Resale Dashboard (MC)")
 #st.caption("Code-along: building a usable dashboard from real resale transactions.")
 
 st.header("Dashboard Overview")
